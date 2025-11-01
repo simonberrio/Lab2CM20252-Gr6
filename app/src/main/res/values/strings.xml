@@ -1,3 +1,17 @@
 <resources>
     <string name="app_name">Lab 2-WorkersWebService</string>
+    <string name="back">Atrás</string>
+    <string name="home_title">Inicio</string>
+    <string name="home_image_description">Imagén de bienvenida</string>
+    <string name="home_text_welcome_title">Bienvenido a Material Catalog!</string>
+    <string name="home_text_welcome_text">Explora el catalogo y agrega al carrito los producto que desees 💫</string>
+    <string name="catalog_title">Catálogo</string>
+    <string name="add_to_cart">Añadir al carrito</string>
+    <string name="cart_title">Carrito</string>
+    <string name="cart_empty">El carrito está vacío</string>
+    <string name="settings_title">Configuración</string>
+    <string name="select_language">Seleccionar Idioma</string>
+    <string name="select_typography">Seleccionar Tipografía</string>
+    <string name="english">Inglés</string>
+    <string name="spanish">Español</string>
 </resources>
